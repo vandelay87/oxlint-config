@@ -8,5 +8,5 @@
     "skipLibCheck": true
   },
   "include": ["*.ts"],
-  "exclude": ["oxlint.config.ts"]
+  "exclude": ["layers.config.ts"]
 }

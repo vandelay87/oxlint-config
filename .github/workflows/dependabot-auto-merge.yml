@@ -2,7 +2,7 @@ name: Dependabot auto-merge
 
 # Patch/minor Dependabot PRs (dev or prod dependencies) are approved and
 # queued for auto-merge automatically once required checks pass — matching
-# how every other PR merges here (via the merge queue, "Merge pull request"
+# how every other PR merges here ("Merge pull request"
 # commits, not squash/rebase). Major version bumps are deliberately excluded
 # and left for manual review, since those are the ones most likely to need a
 # real code change, not just a version-string bump.

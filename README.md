@@ -16,15 +16,15 @@ pnpm add -D oxlint-tsgolint
 
 ## Layers
 
-| Layer       | Plugins                | Covers                                                                                                                                                                                                 |
-| ----------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `base`      | `typescript`, `import` | The `correctness`, `suspicious` and `perf` categories as errors, `func-style: expression`, `prefer-arrow-callback`, `consistent-type-imports` and `no-unused-vars` ignoring names that start with `_`. |
-| `typeAware` | `typescript`           | Type-aware linting and the type-aware rules from typescript-eslint's recommended type-checked set.                                                                                                     |
-| `react`     | `react`, `jsx-a11y`    | React, the rules of hooks (including the React Compiler rules), `only-export-components` and the jsx-a11y recommended rules.                                                                           |
-| `vitest`    | `vitest`               | The Vitest recommended rules. In `*.test.{ts,tsx}` files, `expect-expect` accepts `expect*` helpers and unused names may start with `mock`.                                                            |
-| `jest`      | `jest`                 | The Jest recommended rules with `expect-expect` off. In `*.test.{ts,tsx}` files, Jest globals are defined and unused names may start with `mock`.                                                      |
+| Layer       | Plugins                       | Covers                                                                                                                                                                                                 |
+| ----------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `base`      | `typescript`, `import`        | The `correctness`, `suspicious` and `perf` categories as errors, `func-style: expression`, `prefer-arrow-callback`, `consistent-type-imports` and `no-unused-vars` ignoring names that start with `_`. |
+| `typeAware` | `typescript`                  | Type-aware linting and the type-aware rules from typescript-eslint's recommended type-checked set.                                                                                                     |
+| `react`     | `react`, `jsx-a11y`, `import` | React, the rules of hooks (including the React Compiler rules), `only-export-components` and the jsx-a11y recommended rules.                                                                           |
+| `vitest`    | `vitest`                      | The Vitest recommended rules. In `*.test.{ts,tsx}` files, `expect-expect` accepts `expect*` helpers and unused names may start with `mock`.                                                            |
+| `jest`      | `jest`                        | The Jest recommended rules with `expect-expect` off. In `*.test.{ts,tsx}` files, Jest globals are defined and unused names may start with `mock`.                                                      |
 
-`base` goes first and every repo uses it. The `react` layer relies on the `import` plugin from `base`.
+`base` goes first and every repo uses it.
 
 ## Usage
 

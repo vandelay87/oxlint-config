@@ -1,7 +1,7 @@
 import type { OxlintConfig } from "oxlint";
 
 export const react: OxlintConfig = {
-  plugins: ["react", "jsx-a11y"],
+  plugins: ["react", "jsx-a11y", "import"],
   settings: { react: { version: "19" } },
   rules: {
     "react/display-name": "error",

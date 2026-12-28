@@ -30,7 +30,7 @@ if npm view "${package_name}@${current_version}" version >/dev/null 2>&1; then
 else
   # Only needed on this branch — the npm CLI's trusted-publishing (OIDC) support
   # matters for `npm publish`, not for the read-only `npm view` check above.
-  # Version floor matches package.json's engines.npm.
+  # Trusted publishing needs npm 11.5.1 or later, the floor in package.json's engines.npm.
   npm install -g npm@12.0.2
   pnpm build
   npm publish

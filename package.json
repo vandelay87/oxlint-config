@@ -1,6 +1,6 @@
 {
   "name": "@akli-dev/oxlint-config",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shared Oxlint config for akli.dev repos",
   "homepage": "https://github.com/vandelay87/oxlint-config#readme",
   "bugs": {

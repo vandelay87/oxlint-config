@@ -37,10 +37,7 @@ export const react: OxlintConfig = {
     "jsx-a11y/html-has-lang": "error",
     "jsx-a11y/iframe-has-title": "error",
     "jsx-a11y/img-redundant-alt": "error",
-    "jsx-a11y/interactive-supports-focus": [
-      "error",
-      { tabbable: ["button", "checkbox", "link", "searchbox", "spinbutton", "switch", "textbox"] },
-    ],
+    "jsx-a11y/interactive-supports-focus": "error",
     "jsx-a11y/label-has-associated-control": "error",
     "jsx-a11y/media-has-caption": "error",
     "jsx-a11y/mouse-events-have-key-events": "error",
@@ -82,10 +79,7 @@ export const react: OxlintConfig = {
         fieldset: ["radiogroup", "presentation"],
       },
     ],
-    "jsx-a11y/no-noninteractive-tabindex": [
-      "error",
-      { tags: [], roles: ["tabpanel"], allowExpressionValues: true },
-    ],
+    "jsx-a11y/no-noninteractive-tabindex": "error",
     "jsx-a11y/no-redundant-roles": "error",
     "jsx-a11y/no-static-element-interactions": [
       "error",
